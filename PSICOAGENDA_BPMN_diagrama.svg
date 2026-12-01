@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2330" height="930" viewBox="0 0 2330 930" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect width="2330" height="930" fill="#fff"/>
+<rect x="1" y="1" width="2328" height="239" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="36" y1="0" x2="36" y2="240" stroke="#222" stroke-width="2"/>
+<text transform="translate(21,120.0) rotate(-90)" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Psicóloga</text>
+<rect x="1" y="241" width="2328" height="459" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="36" y1="240" x2="36" y2="700" stroke="#222" stroke-width="2"/>
+<text transform="translate(21,470.0) rotate(-90)" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Sistema PsicoAgenda</text>
+<rect x="1" y="701" width="2328" height="229" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="36" y1="700" x2="36" y2="930" stroke="#222" stroke-width="2"/>
+<text transform="translate(21,815.0) rotate(-90)" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Paciente</text>
+<path d="M107,115 L190,115" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M230,149 L230,296" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M320,330 L388,330" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M410,308 L410,149" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M410,352 L410,430 L140,430 L140,115 L190,115" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M320,115 L345,115" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M475,115 L543,115" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M587,115 L655,115" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M565,137 L565,296" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M630,330 L655,330" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M720,149 L720,296" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M785,330 L853,330" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M875,352 L875,416" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M810,450 L755,450 L755,364" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M897,330 L1120,330" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M107,820 L190,820" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M225,786 L225,594" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M320,560 L388,560" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M432,560 L460,560 L460,820 L655,820" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M410,582 L410,745 L285,745 L285,786" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M685,786 L685,594" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M785,560 L853,560" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M875,582 L875,745 L755,745 L755,786" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M897,560 L965,560" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1030,526 L1030,149" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1095,115 L1163,115" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1185,137 L1185,296" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1207,115 L1260,115 L1260,560 L1295,560" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1185,364 L1185,786" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1360,594 L1360,820 L1250,820" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1250,330 L1323,330" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1357,330 L1430,330" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1495,364 L1495,786" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1560,330 L1633,330" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1560,820 L1628,820" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1672,820 L1740,820" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1650,798 L1650,594" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1650,526 L1650,472" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1650,313 L1650,115 L1740,115" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1805,786 L1805,149" fill="none" stroke="#222" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#ar)"/>
+<path d="M1870,115 L1938,115" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1982,115 L2050,115" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1960,137 L1960,296" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1960,364 L1960,423" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M2115,149 L2115,296" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M2180,330 L2253,330" fill="none" stroke="#222" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="420" y="250" font-size="13" fill="#222" font-weight="bold">Sí</text>
+<text x="420" y="385" font-size="13" fill="#222" font-weight="bold">No</text>
+<text x="599" y="107" font-size="13" fill="#222" font-weight="bold">Sí</text>
+<text x="575" y="205" font-size="13" fill="#222" font-weight="bold">No</text>
+<text x="885" y="392" font-size="13" fill="#222" font-weight="bold">No</text>
+<text x="911" y="322" font-size="13" fill="#222" font-weight="bold">Sí</text>
+<text x="440" y="552" font-size="13" fill="#222" font-weight="bold">Sí</text>
+<text x="420" y="660" font-size="13" fill="#222" font-weight="bold">No</text>
+<text x="885" y="690" font-size="13" fill="#222" font-weight="bold">No: se avisa al paciente</text>
+<text x="911" y="552" font-size="13" fill="#222" font-weight="bold">Sí</text>
+<text x="1195" y="210" font-size="13" fill="#222" font-weight="bold">Sí</text>
+<text x="1221" y="107" font-size="13" fill="#222" font-weight="bold">No</text>
+<text x="1682" y="812" font-size="13" fill="#222" font-weight="bold">Sí</text>
+<text x="1660" y="722" font-size="13" fill="#222" font-weight="bold">No</text>
+<text x="1994" y="107" font-size="13" fill="#222" font-weight="bold">Sí</text>
+<text x="1970" y="205" font-size="13" fill="#222" font-weight="bold">No</text>
+<circle cx="90" cy="115" r="17" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="90" y="149" text-anchor="middle" font-size="12.5" fill="#222">Acceso al sistema</text>
+<rect x="190.0" y="81.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="255" y="119.5" text-anchor="middle" font-size="12.5" fill="#222">Iniciar sesión</text>
+<rect x="345.0" y="81.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="410" y="119.5" text-anchor="middle" font-size="12.5" fill="#222">Buscar paciente</text>
+<polygon points="565,93 587,115 565,137 543,115" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M557,107 L573,123 M573,107 L557,123" stroke="#222" stroke-width="3"/>
+<text x="565" y="65" text-anchor="middle" font-size="12.5" fill="#222">¿Paciente ya</text>
+<text x="565" y="79" text-anchor="middle" font-size="12.5" fill="#222">registrado?</text>
+<rect x="655.0" y="81.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="720" y="112.2" text-anchor="middle" font-size="12.5" fill="#222">Agendar cita en</text>
+<text x="720" y="126.8" text-anchor="middle" font-size="12.5" fill="#222">PsicoAgenda</text>
+<rect x="965.0" y="81.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1030" y="105.0" text-anchor="middle" font-size="12.5" fill="#222">Revisar solicitud</text>
+<text x="1030" y="119.5" text-anchor="middle" font-size="12.5" fill="#222">de cita pendiente</text>
+<text x="1030" y="134.0" text-anchor="middle" font-size="12.5" fill="#222">(recibe aviso)</text>
+<polygon points="1185,93 1207,115 1185,137 1163,115" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M1177,107 L1193,123 M1193,107 L1177,123" stroke="#222" stroke-width="3"/>
+<text x="1185" y="65" text-anchor="middle" font-size="12.5" fill="#222">¿Acepta la</text>
+<text x="1185" y="79" text-anchor="middle" font-size="12.5" fill="#222">solicitud?</text>
+<rect x="1740.0" y="81.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1805" y="97.8" text-anchor="middle" font-size="12.5" fill="#222">Atender paciente</text>
+<text x="1805" y="112.2" text-anchor="middle" font-size="12.5" fill="#222">(presencial o</text>
+<text x="1805" y="126.8" text-anchor="middle" font-size="12.5" fill="#222">enlace de</text>
+<text x="1805" y="141.2" text-anchor="middle" font-size="12.5" fill="#222">videollamada)</text>
+<polygon points="1960,93 1982,115 1960,137 1938,115" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M1952,107 L1968,123 M1968,107 L1952,123" stroke="#222" stroke-width="3"/>
+<text x="1960" y="65" text-anchor="middle" font-size="12.5" fill="#222">¿Asistió el</text>
+<text x="1960" y="79" text-anchor="middle" font-size="12.5" fill="#222">paciente?</text>
+<rect x="2050.0" y="81.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="2115" y="105.0" text-anchor="middle" font-size="12.5" fill="#222">Registrar bitácora,</text>
+<text x="2115" y="119.5" text-anchor="middle" font-size="12.5" fill="#222">tareas de sesión y</text>
+<text x="2115" y="134.0" text-anchor="middle" font-size="12.5" fill="#222">cobro</text>
+<rect x="190.0" y="296.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="255" y="327.2" text-anchor="middle" font-size="12.5" fill="#222">Validar</text>
+<text x="255" y="341.8" text-anchor="middle" font-size="12.5" fill="#222">credenciales</text>
+<polygon points="410,308 432,330 410,352 388,330" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M402,322 L418,338 M418,322 L402,338" stroke="#222" stroke-width="3"/>
+<text x="402" y="370" text-anchor="end" font-size="12.5" fill="#222">¿Son válidas?</text>
+<rect x="500.0" y="296.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="565" y="320.0" text-anchor="middle" font-size="12.5" fill="#222">Registrar paciente</text>
+<text x="565" y="334.5" text-anchor="middle" font-size="12.5" fill="#222">(cita única, sin</text>
+<text x="565" y="349.0" text-anchor="middle" font-size="12.5" fill="#222">cuenta)</text>
+<rect x="655.0" y="296.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="720" y="312.8" text-anchor="middle" font-size="12.5" fill="#222">Validar</text>
+<text x="720" y="327.2" text-anchor="middle" font-size="12.5" fill="#222">disponibilidad</text>
+<text x="720" y="341.8" text-anchor="middle" font-size="12.5" fill="#222">(horario, bloqueos</text>
+<text x="720" y="356.2" text-anchor="middle" font-size="12.5" fill="#222">y empalmes)</text>
+<polygon points="875,308 897,330 875,352 853,330" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M867,322 L883,338 M883,322 L867,338" stroke="#222" stroke-width="3"/>
+<text x="871" y="286" text-anchor="middle" font-size="12.5" fill="#222">¿Hay espacio?</text>
+<rect x="810.0" y="416.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="875" y="440.0" text-anchor="middle" font-size="12.5" fill="#222">Avisar que no hay</text>
+<text x="875" y="454.5" text-anchor="middle" font-size="12.5" fill="#222">espacio e intentar</text>
+<text x="875" y="469.0" text-anchor="middle" font-size="12.5" fill="#222">otro horario</text>
+<rect x="1120.0" y="296.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1185" y="320.0" text-anchor="middle" font-size="12.5" fill="#222">Guardar cita</text>
+<text x="1185" y="334.5" text-anchor="middle" font-size="12.5" fill="#222">confirmada y</text>
+<text x="1185" y="349.0" text-anchor="middle" font-size="12.5" fill="#222">actualizar agenda</text>
+<circle cx="1340" cy="330" r="17" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="1340" cy="330" r="13" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M1340,322 L1340,330 L1345,334" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="1340" y="364" text-anchor="middle" font-size="12.5" fill="#222">24 h antes de la</text>
+<text x="1340" y="378" text-anchor="middle" font-size="12.5" fill="#222">cita</text>
+<rect x="1430.0" y="296.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1495" y="320.0" text-anchor="middle" font-size="12.5" fill="#222">Enviar</text>
+<text x="1495" y="334.5" text-anchor="middle" font-size="12.5" fill="#222">recordatorios (24 h</text>
+<text x="1495" y="349.0" text-anchor="middle" font-size="12.5" fill="#222">y 2 h antes)</text>
+<circle cx="1650" cy="330" r="17" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="1650" cy="330" r="13" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M1650,322 L1650,330 L1655,334" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="1650" y="364" text-anchor="middle" font-size="12.5" fill="#222">Día de la cita</text>
+<rect x="1895.0" y="296.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1960" y="327.2" text-anchor="middle" font-size="12.5" fill="#222">Marcar «No asistió»</text>
+<text x="1960" y="341.8" text-anchor="middle" font-size="12.5" fill="#222">y condonar el cobro</text>
+<rect x="2050.0" y="296.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="2115" y="320.0" text-anchor="middle" font-size="12.5" fill="#222">Cerrar cita como</text>
+<text x="2115" y="334.5" text-anchor="middle" font-size="12.5" fill="#222">Completada y</text>
+<text x="2115" y="349.0" text-anchor="middle" font-size="12.5" fill="#222">registrar pago</text>
+<circle cx="2270" cy="330" r="17" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="2270" y="364" text-anchor="middle" font-size="12.5" fill="#222">Cita concluida y</text>
+<text x="2270" y="378" text-anchor="middle" font-size="12.5" fill="#222">registrada</text>
+<circle cx="1960" cy="440" r="17" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="1960" y="474" text-anchor="middle" font-size="12.5" fill="#222">Cita cerrada sin</text>
+<text x="1960" y="488" text-anchor="middle" font-size="12.5" fill="#222">asistencia</text>
+<rect x="190.0" y="526.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="255" y="550.0" text-anchor="middle" font-size="12.5" fill="#222">Validar</text>
+<text x="255" y="564.5" text-anchor="middle" font-size="12.5" fill="#222">credenciales o</text>
+<text x="255" y="579.0" text-anchor="middle" font-size="12.5" fill="#222">código de correo</text>
+<polygon points="410,538 432,560 410,582 388,560" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M402,552 L418,568 M418,552 L402,568" stroke="#222" stroke-width="3"/>
+<text x="402" y="526" text-anchor="end" font-size="12.5" fill="#222">¿Son válidos?</text>
+<rect x="655.0" y="526.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="720" y="542.8" text-anchor="middle" font-size="12.5" fill="#222">Validar</text>
+<text x="720" y="557.2" text-anchor="middle" font-size="12.5" fill="#222">disponibilidad</text>
+<text x="720" y="571.8" text-anchor="middle" font-size="12.5" fill="#222">(horario, bloqueos,</text>
+<text x="720" y="586.2" text-anchor="middle" font-size="12.5" fill="#222">no mismo día)</text>
+<polygon points="875,538 897,560 875,582 853,560" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M867,552 L883,568 M883,552 L867,568" stroke="#222" stroke-width="3"/>
+<text x="875" y="516" text-anchor="middle" font-size="12.5" fill="#222">¿Hay espacio?</text>
+<rect x="965.0" y="526.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1030" y="550.0" text-anchor="middle" font-size="12.5" fill="#222">Registrar solicitud</text>
+<text x="1030" y="564.5" text-anchor="middle" font-size="12.5" fill="#222">pendiente y avisar</text>
+<text x="1030" y="579.0" text-anchor="middle" font-size="12.5" fill="#222">a la psicóloga</text>
+<rect x="1295.0" y="526.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1360" y="550.0" text-anchor="middle" font-size="12.5" fill="#222">Rechazar solicitud</text>
+<text x="1360" y="564.5" text-anchor="middle" font-size="12.5" fill="#222">y notificar al</text>
+<text x="1360" y="579.0" text-anchor="middle" font-size="12.5" fill="#222">paciente</text>
+<rect x="1585.0" y="526.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1650" y="542.8" text-anchor="middle" font-size="12.5" fill="#222">Cancelar cita,</text>
+<text x="1650" y="557.2" text-anchor="middle" font-size="12.5" fill="#222">liberar horario y</text>
+<text x="1650" y="571.8" text-anchor="middle" font-size="12.5" fill="#222">avisar a la</text>
+<text x="1650" y="586.2" text-anchor="middle" font-size="12.5" fill="#222">psicóloga</text>
+<circle cx="1650" cy="455" r="17" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="1676" y="460" text-anchor="start" font-size="12.5" fill="#222">Cita cancelada</text>
+<circle cx="90" cy="820" r="17" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="90" y="854" text-anchor="middle" font-size="12.5" fill="#222">Acceso al sistema</text>
+<rect x="190.0" y="786.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="255" y="810.0" text-anchor="middle" font-size="12.5" fill="#222">Registrarse (código</text>
+<text x="255" y="824.5" text-anchor="middle" font-size="12.5" fill="#222">por correo) o</text>
+<text x="255" y="839.0" text-anchor="middle" font-size="12.5" fill="#222">iniciar sesión</text>
+<rect x="655.0" y="786.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="720" y="810.0" text-anchor="middle" font-size="12.5" fill="#222">Solicitar cita</text>
+<text x="720" y="824.5" text-anchor="middle" font-size="12.5" fill="#222">(fecha, hora,</text>
+<text x="720" y="839.0" text-anchor="middle" font-size="12.5" fill="#222">modalidad y motivo)</text>
+<rect x="1120.0" y="786.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1185" y="817.2" text-anchor="middle" font-size="12.5" fill="#222">Recibe aviso de su</text>
+<text x="1185" y="831.8" text-anchor="middle" font-size="12.5" fill="#222">cita o del rechazo</text>
+<rect x="1430.0" y="786.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1495" y="817.2" text-anchor="middle" font-size="12.5" fill="#222">Recibe recordatorio</text>
+<text x="1495" y="831.8" text-anchor="middle" font-size="12.5" fill="#222">de la cita</text>
+<polygon points="1650,798 1672,820 1650,842 1628,820" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M1642,812 L1658,828 M1658,812 L1642,828" stroke="#222" stroke-width="3"/>
+<text x="1650" y="856" text-anchor="middle" font-size="12.5" fill="#222">¿Puede asistir?</text>
+<rect x="1740.0" y="786.0" width="130" height="68" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1805" y="810.0" text-anchor="middle" font-size="12.5" fill="#222">Acude a la cita</text>
+<text x="1805" y="824.5" text-anchor="middle" font-size="12.5" fill="#222">(consultorio o en</text>
+<text x="1805" y="839.0" text-anchor="middle" font-size="12.5" fill="#222">línea)</text>
+</svg>
